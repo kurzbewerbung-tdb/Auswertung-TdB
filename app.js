@@ -1,8 +1,5 @@
 const SUPABASE_URL = "https://eyxmofyhybuoacijfpvh.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_HnigiKOqY4qEE4tpV2N5mA_xk5PvJlj";
-const SUPABASE_URL = "HIER_SUPABASE_PROJECT_URL_EINTRAGEN";
-const SUPABASE_ANON_KEY = "HIER_SUPABASE_ANON_ODER_PUBLISHABLE_KEY_EINTRAGEN";
-
 const configured = SUPABASE_URL.startsWith("https://") &&
   !SUPABASE_URL.includes("HIER_") && !SUPABASE_ANON_KEY.includes("HIER_");
 const db = configured && window.supabase
